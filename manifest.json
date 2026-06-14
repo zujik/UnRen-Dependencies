@@ -9,12 +9,12 @@
     "v1.0.0": {
       "published": "2026-06-13",
       "assets": [
-        "licenses/GPL-3.0.txt",
-        "licenses/unrpyc.MIT.txt",
-        "licenses/unren_forall.GPL-3.txt",
-        "licenses/rpyc_corrector.BSD-2-Clause.txt",
-        "licenses/altrpatool.GPL-3.txt",
-        "licenses/rpatool.WTFPL.txt",
+        "GPL-3.0.txt",
+        "unrpyc.MIT.txt",
+        "unren_forall.GPL-3.txt",
+        "rpyc_corrector.BSD-2-Clause.txt",
+        "altrpatool.GPL-3.txt",
+        "rpatool.WTFPL.txt",
         "unrpyc-2.0.4.tar.xz",
         "rpatool.tar.xz",
         "unren-forall-la_0.77.tar.xz",
