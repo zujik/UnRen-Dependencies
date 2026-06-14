@@ -15,7 +15,7 @@ It does **not** contain UnRen patches, py3 ports, or the `UnRen.sh` orchestrator
 | `unren-forall-la_0.77.tar.xz` | [Lurmel/UnRen-forall](https://github.com/Lurmel/UnRen-forall) tag `la_0.77` | GPL-3.0 |
 | `altrpatool.tar.xz` | Embedded in UnRen-forall (original) | GPL-3.0 |
 | `rpyc-corrector-1.04.tar.xz` | Anne O'nymous / F95zone v1.04 | BSD-2-Clause |
-| `licenses/*.txt` | Copied from UnRen-Desktop `licenses/` | Per file |
+| `licenses/*.txt` | Copied from UnRen-Desktop `licenses/` (incl. `GPL-3.0.txt`) | Per file |
 
 **Patched working copies** live only in UnRen-Desktop (`tools/unrpyc-py3/`,
 `tools/forall/`, `tools/altrpatool-py3/`, `tools/rpyccorrect-py3/`, etc.).

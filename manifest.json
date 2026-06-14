@@ -7,8 +7,9 @@
   "consumer": "https://github.com/zujik/UnRen-Desktop",
   "releases": {
     "v1.0.0": {
-      "published": null,
+      "published": "2026-06-13",
       "assets": [
+        "licenses/GPL-3.0.txt",
         "licenses/unrpyc.MIT.txt",
         "licenses/unren_forall.GPL-3.txt",
         "licenses/rpyc_corrector.BSD-2-Clause.txt",
