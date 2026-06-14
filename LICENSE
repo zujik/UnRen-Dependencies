@@ -1,0 +1,13 @@
+UnRen-Dependencies — vendor mirror index
+Copyright (C) 2026 Kijuz (F95zone: Kijuz · GitHub: zujik)
+
+This repository's documentation and release index are free software: you can
+redistribute and/or modify them under the terms of the GNU General Public
+License as published by the Free Software Foundation, version 3.
+
+Release archives (tarballs) bundled in GitHub Releases are third-party works
+each under its own upstream license — see README.md and docs/SOURCE_MAP.md.
+
+Full GPL-3.0 text: https://www.gnu.org/licenses/gpl-3.0.txt
+Identical copy also ships in release asset `licenses/GPL-3.0.txt` when published
+from UnRen-Desktop `scripts/package-mirror-release.sh`.

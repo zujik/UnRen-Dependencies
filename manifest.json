@@ -1,0 +1,26 @@
+{
+  "name": "UnRen-Dependencies",
+  "maintainer": {
+    "name": "Kijuz",
+    "github": "zujik"
+  },
+  "consumer": "https://github.com/zujik/UnRen-Desktop",
+  "releases": {
+    "v1.0.0": {
+      "published": null,
+      "assets": [
+        "licenses/unrpyc.MIT.txt",
+        "licenses/unren_forall.GPL-3.txt",
+        "licenses/rpyc_corrector.BSD-2-Clause.txt",
+        "licenses/altrpatool.GPL-3.txt",
+        "licenses/rpatool.WTFPL.txt",
+        "unrpyc-2.0.4.tar.xz",
+        "rpatool.tar.xz",
+        "unren-forall-la_0.77.tar.xz",
+        "altrpatool.tar.xz",
+        "rpyc-corrector-1.04.tar.xz"
+      ],
+      "note": "Pristine upstream snapshots — not UnRen-Desktop patched trees"
+    }
+  }
+}

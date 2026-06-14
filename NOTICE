@@ -1,0 +1,11 @@
+UnRen-Dependencies
+Copyright (c) 2026 Kijuz (F95zone: Kijuz · GitHub: zujik)
+
+This repository indexes and redistributes third-party Ren'Py tooling for
+compliance and mirror purposes. The repository documentation is licensed under
+GPL-3.0-only — see LICENSE.
+
+Each release archive retains the license of its upstream author. See README.md
+and docs/SOURCE_MAP.md.
+
+When redistributing, preserve all license files under `licenses/` in each release.
